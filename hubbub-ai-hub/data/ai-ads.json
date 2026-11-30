@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "statuses": {
   "live": "Live",
   "beta": "Beta",
@@ -20,15 +20,16 @@
    "buying": "Self-serve Ads Manager (ads.openai.com), ad-tech partners such as Criteo, and a Shopify app.",
    "pricing": "CPM at launch; CPC bidding added May 2026.",
    "announced": "2026-01-16",
-   "updated": "2026-11-21",
+   "updated": "2026-11-25",
    "sources": [
     "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
     "https://ppc.land/advertisers-in-26-more-countries-gain-chatgpt-ads-bringing-the-total-to-89/",
     "https://www.seroundtable.com/openai-chatgpt-ads-visual-ads-42493.html",
-    "https://americanbazaaronline.com/2026/11/21/us-advertisers-pour-70-7-million-into-chatgpt-ads-in-just-six-months-492825"
+    "https://americanbazaaronline.com/2026/11/21/us-advertisers-pour-70-7-million-into-chatgpt-ads-in-just-six-months-492825",
+    "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/"
    ],
    "official_source": true,
-   "notes": "Country count and rollout dates come from trade press. Not shown to under-18s or next to health, mental health or political topics. Third-party estimate (AdClarity, Nov 2026): about $70.7M of US ChatGPT ad spend in October 2026, up 127% on April."
+   "notes": "Country count and rollout dates come from trade press. Not shown to under-18s or next to health, mental health or political topics. Third-party estimate (AdClarity, Nov 2026): about $70.7M of US ChatGPT ad spend in October 2026, up 127% on April. OpenAI says advertisers will not get prompt-level reports: ads match queries ChatGPT writes itself, and reporting is aggregate (impressions, clicks, spend, CTR, CPC, CPM, conversions) (Nov 2026)."
   },
   {
    "product": "Ads in AI Overviews",

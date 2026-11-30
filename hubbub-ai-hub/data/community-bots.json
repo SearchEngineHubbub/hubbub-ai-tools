@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "source": {
   "name": "ai.robots.txt",
   "url": "https://github.com/ai-robots-txt/ai.robots.txt",
@@ -270,14 +270,6 @@
    "function": "AI Agents",
    "respects_robots": "Yes",
    "about": "ChatGPT Agent is an AI agent created by OpenAI that can use a web browser. It can intelligently navigate and interact with websites to complete multi-step tasks on behalf… More info can be found at…"
-  },
-  {
-   "name": "Claude-Agent",
-   "operator": "Unclear at this time",
-   "type": "assistant",
-   "function": "AI Agents",
-   "respects_robots": "Unclear at this time",
-   "about": "Claude-Agent is Anthropic's cloud browser agent for Claude Duet. It navigates websites and completes multi-step tasks on behalf of users. More info can be found at https://knownagents.com/agents/claude-agent"
   },
   {
    "name": "Claude-Code",
@@ -598,14 +590,6 @@
    "function": "AI Coding Agents",
    "respects_robots": "Unclear at this time",
    "about": "Gemini CLI is an AI coding agent by Google that can query and edit large codebases, generate apps from images or PDFs, and automate complex workflows directly from the te… More info can be found at…"
-  },
-  {
-   "name": "Google-GeminiNotebook",
-   "operator": "Unclear at this time",
-   "type": "assistant",
-   "function": "AI Assistants",
-   "respects_robots": "Unclear at this time",
-   "about": "Google-GeminiNotebook fetches individual URLs that users add as sources in Gemini Notebook so Google can analyze and summarize their content. More info can be found at https://knownagents.com/agents/google-gemininotebook"
   },
   {
    "name": "Google-NotebookLM",

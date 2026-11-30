@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "source": {
   "name": "Trakkr Data",
   "url": "https://trakkr.ai/data",
@@ -73,9 +73,9 @@
   {
    "theme": "traffic",
    "figure": "+36.8%",
-   "headline": "AI referrals to websites are up 36.8% on the previous 30 days, to a record of about 255,000 pageviews a day across the panel.",
-   "detail": "6,860 sites using Google Analytics 4",
-   "period": "30 days to 19 Nov 2026",
+   "headline": "AI referrals to websites are up 36.8% on the previous 30 days, to a record of about 268,000 pageviews a day across the panel.",
+   "detail": "6,880 sites using Google Analytics 4",
+   "period": "30 days to 23 Nov 2026",
    "url": "https://trakkr.ai/data/ai-traffic",
    "id": "traffic-1"
   },
@@ -338,129 +338,129 @@
    "theme": "traffic",
    "title": "Pageviews from AI, day by day",
    "unit": "count",
-   "basis": "7-day average of daily pageviews from AI assistants across 6,860 sites using Google Analytics 4. Data through 19 Nov 2026.",
+   "basis": "7-day average of daily pageviews from AI assistants across 6,880 sites using Google Analytics 4. Data through 23 Nov 2026.",
    "change": "+36.8% on the previous 30 days",
    "url": "https://trakkr.ai/data",
    "points": [
     [
-     "21 Oct 2026",
-     172485
-    ],
-    [
-     "22 Oct 2026",
-     184411
-    ],
-    [
-     "23 Oct 2026",
-     194641
-    ],
-    [
-     "24 Oct 2026",
-     203117
-    ],
-    [
      "25 Oct 2026",
-     210092
+     210134
     ],
     [
      "26 Oct 2026",
-     215492
+     215531
     ],
     [
      "27 Oct 2026",
-     219746
+     219781
     ],
     [
      "28 Oct 2026",
-     223452
+     223485
     ],
     [
      "29 Oct 2026",
-     225790
+     225819
     ],
     [
      "30 Oct 2026",
-     226577
+     226600
     ],
     [
      "31 Oct 2026",
-     226110
+     226131
     ],
     [
      "1 Nov 2026",
-     225238
+     225256
     ],
     [
      "2 Nov 2026",
-     224761
+     224779
     ],
     [
      "3 Nov 2026",
-     224377
+     224392
     ],
     [
      "4 Nov 2026",
-     224054
+     224065
     ],
     [
      "5 Nov 2026",
-     223621
+     223632
     ],
     [
      "6 Nov 2026",
-     223183
+     223197
     ],
     [
      "7 Nov 2026",
-     223490
+     223504
     ],
     [
      "8 Nov 2026",
-     223979
+     223994
     ],
     [
      "9 Nov 2026",
-     224621
+     224635
     ],
     [
      "10 Nov 2026",
-     226270
+     226418
     ],
     [
      "11 Nov 2026",
-     228918
+     229289
     ],
     [
      "12 Nov 2026",
-     232013
+     232671
     ],
     [
      "13 Nov 2026",
-     235987
+     236983
     ],
     [
      "14 Nov 2026",
-     239430
+     240662
     ],
     [
      "15 Nov 2026",
-     242815
+     244202
     ],
     [
      "16 Nov 2026",
-     246314
+     247812
     ],
     [
      "17 Nov 2026",
-     249390
+     250835
     ],
     [
      "18 Nov 2026",
-     252250
+     253531
     ],
     [
      "19 Nov 2026",
-     254930
+     256205
+    ],
+    [
+     "20 Nov 2026",
+     258868
+    ],
+    [
+     "21 Nov 2026",
+     261697
+    ],
+    [
+     "22 Nov 2026",
+     264277
+    ],
+    [
+     "23 Nov 2026",
+     267952
     ]
    ]
   },
@@ -503,6 +503,10 @@
     [
      "23 Nov 2026",
      90.6
+    ],
+    [
+     "30 Nov 2026",
+     90.6
     ]
    ]
   },
@@ -522,6 +526,10 @@
     [
      "23 Nov 2026",
      98.9
+    ],
+    [
+     "30 Nov 2026",
+     98.9
     ]
    ]
   }
@@ -529,14 +537,14 @@
  "summary": {
   "title": "What the data says right now",
   "range": "Jan 2025 to Nov 2026",
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "points": [
    {
     "theme": "traffic",
     "figure": "+36.8%",
     "text": "AI referral traffic is up 36.8% in 30 days. ChatGPT still sends 90.6% of it, but Claude's share rose 3.7 points to 5.7%.",
     "take": "Report AI referrals as their own channel, and start with ChatGPT.",
-    "period": "30 days to 19 Nov 2026"
+    "period": "30 days to 23 Nov 2026"
    },
    {
     "theme": "citations",
@@ -636,8 +644,8 @@
   "paper": "https://arxiv.org/abs/2506.05334"
  },
  "openrouter": {
-  "period": "Week to 21 Nov 2026",
-  "checked": "2026-11-23",
+  "period": "Week to 29 Nov 2026",
+  "checked": "2026-11-30",
   "url": "https://openrouter.ai/rankings",
   "licence": "CC BY 4.0",
   "basis": "Tokens processed through OpenRouter, a service developers use to call hundreds of AI models through one API. It shows what developers build with, not what consumers use.",
@@ -646,63 +654,63 @@
     1,
     "DeepSeek V4.1 Flash 1017",
     "DeepSeek",
-    63.3
+    100
    ],
    [
     2,
-    "DeepSeek V4.1 Flash",
-    "DeepSeek",
-    15.3
+    "Hy4 flash",
+    "Tencent",
+    26.6
    ],
    [
     3,
-    "GLM 5.3 Flash",
-    "Z.ai",
-    11.6
+    "DeepSeek V4.1 Flash",
+    "DeepSeek",
+    13.5
    ],
    [
     4,
-    "GPT-6 Luna",
-    "OpenAI",
-    8.51
+    "GLM 5.3 Flash",
+    "Z.ai",
+    12
    ],
    [
     5,
-    "Claude Opus 5.5",
-    "Anthropic",
-    7.06
+    "GPT-6 Luna",
+    "OpenAI",
+    7.39
    ],
    [
     6,
-    "Hy4 flash",
-    "Tencent",
-    6.51
+    "Claude Opus 5.5",
+    "Anthropic",
+    6.55
    ],
    [
     7,
     "MiniMax M3.1 Flash",
     "MiniMax",
-    4.2
+    4.76
    ],
    [
     8,
     "Kimi K3.1 Pro",
     "Moonshot AI",
-    3.88
+    4.71
    ],
    [
     9,
-    "Step 5 Preview",
-    "StepFun",
-    3.84
+    "GLM 5.3",
+    "Z.ai",
+    4.37
    ],
    [
     10,
-    "MiMo-V2.6-Flash",
-    "Xiaomi",
-    3.83
+    "Nemotron 3 Ultra (free)",
+    "NVIDIA",
+    4.33
    ]
   ],
-  "note": "Cheap, fast models from DeepSeek and Z.ai lead developer usage, while the Search Arena leaderboard above is led by flagship models from Alibaba, OpenAI and Anthropic. Popular with builders is not the same as preferred by searchers."
+  "note": "Cheap, fast models from DeepSeek, Tencent and Z.ai lead developer usage, while the Search Arena leaderboard above is led by flagship models from Alibaba, OpenAI and Anthropic. Popular with builders is not the same as preferred by searchers."
  }
 }
