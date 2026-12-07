@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "source": {
   "name": "Trakkr Data",
   "url": "https://trakkr.ai/data",
@@ -72,10 +72,10 @@
  "insights": [
   {
    "theme": "traffic",
-   "figure": "+36.8%",
-   "headline": "AI referrals to websites are up 36.8% on the previous 30 days, to a record of about 268,000 pageviews a day across the panel.",
-   "detail": "6,880 sites using Google Analytics 4",
-   "period": "30 days to 23 Nov 2026",
+   "figure": "+42.0%",
+   "headline": "AI referrals to websites are up 42.0% on the previous 30 days, to a record of about 320,000 pageviews a day across the panel.",
+   "detail": "7,134 sites using Google Analytics 4",
+   "period": "30 days to 2 Dec 2026",
    "url": "https://trakkr.ai/data/ai-traffic",
    "id": "traffic-1"
   },
@@ -338,129 +338,129 @@
    "theme": "traffic",
    "title": "Pageviews from AI, day by day",
    "unit": "count",
-   "basis": "7-day average of daily pageviews from AI assistants across 6,880 sites using Google Analytics 4. Data through 23 Nov 2026.",
-   "change": "+36.8% on the previous 30 days",
+   "basis": "7-day average of daily pageviews from AI assistants across 7,134 sites using Google Analytics 4. Data through 2 Dec 2026.",
+   "change": "+42.0% on the previous 30 days",
    "url": "https://trakkr.ai/data",
    "points": [
     [
-     "25 Oct 2026",
-     210134
-    ],
-    [
-     "26 Oct 2026",
-     215531
-    ],
-    [
-     "27 Oct 2026",
-     219781
-    ],
-    [
-     "28 Oct 2026",
-     223485
-    ],
-    [
-     "29 Oct 2026",
-     225819
-    ],
-    [
-     "30 Oct 2026",
-     226600
-    ],
-    [
-     "31 Oct 2026",
-     226131
-    ],
-    [
-     "1 Nov 2026",
-     225256
-    ],
-    [
-     "2 Nov 2026",
-     224779
-    ],
-    [
      "3 Nov 2026",
-     224392
+     230568
     ],
     [
      "4 Nov 2026",
-     224065
+     230483
     ],
     [
      "5 Nov 2026",
-     223632
+     230237
     ],
     [
      "6 Nov 2026",
-     223197
+     229900
     ],
     [
      "7 Nov 2026",
-     223504
+     230260
     ],
     [
      "8 Nov 2026",
-     223994
+     230722
     ],
     [
      "9 Nov 2026",
-     224635
+     231317
     ],
     [
      "10 Nov 2026",
-     226418
+     232907
     ],
     [
      "11 Nov 2026",
-     229289
+     235563
     ],
     [
      "12 Nov 2026",
-     232671
+     238792
     ],
     [
      "13 Nov 2026",
-     236983
+     243030
     ],
     [
      "14 Nov 2026",
-     240662
+     246812
     ],
     [
      "15 Nov 2026",
-     244202
+     250600
     ],
     [
      "16 Nov 2026",
-     247812
+     254531
     ],
     [
      "17 Nov 2026",
-     250835
+     257958
     ],
     [
      "18 Nov 2026",
-     253531
+     261183
     ],
     [
      "19 Nov 2026",
-     256205
+     264309
     ],
     [
      "20 Nov 2026",
-     258868
+     267367
     ],
     [
      "21 Nov 2026",
-     261697
+     270461
     ],
     [
      "22 Nov 2026",
-     264277
+     273252
     ],
     [
      "23 Nov 2026",
-     267952
+     277612
+    ],
+    [
+     "24 Nov 2026",
+     282516
+    ],
+    [
+     "25 Nov 2026",
+     286446
+    ],
+    [
+     "26 Nov 2026",
+     289672
+    ],
+    [
+     "27 Nov 2026",
+     295349
+    ],
+    [
+     "28 Nov 2026",
+     301611
+    ],
+    [
+     "29 Nov 2026",
+     308178
+    ],
+    [
+     "30 Nov 2026",
+     313940
+    ],
+    [
+     "1 Dec 2026",
+     317909
+    ],
+    [
+     "2 Dec 2026",
+     320288
     ]
    ]
   },
@@ -507,6 +507,10 @@
     [
      "30 Nov 2026",
      90.6
+    ],
+    [
+     "7 Dec 2026",
+     90.6
     ]
    ]
   },
@@ -530,21 +534,25 @@
     [
      "30 Nov 2026",
      98.9
+    ],
+    [
+     "7 Dec 2026",
+     107
     ]
    ]
   }
  ],
  "summary": {
   "title": "What the data says right now",
-  "range": "Jan 2025 to Nov 2026",
-  "checked": "2026-11-30",
+  "range": "Jan 2025 to Dec 2026",
+  "checked": "2026-12-07",
   "points": [
    {
     "theme": "traffic",
-    "figure": "+36.8%",
-    "text": "AI referral traffic is up 36.8% in 30 days. ChatGPT still sends 90.6% of it, but Claude's share rose 3.7 points to 5.7%.",
+    "figure": "+42.0%",
+    "text": "AI referral traffic is up 42.0% in 30 days, to a record of about 320,000 pageviews a day. ChatGPT sends 90.6% of it, and Claude's share is rising fastest.",
     "take": "Report AI referrals as their own channel, and start with ChatGPT.",
-    "period": "30 days to 23 Nov 2026"
+    "period": "30 days to 2 Dec 2026"
    },
    {
     "theme": "citations",
@@ -644,8 +652,8 @@
   "paper": "https://arxiv.org/abs/2506.05334"
  },
  "openrouter": {
-  "period": "Week to 29 Nov 2026",
-  "checked": "2026-11-30",
+  "period": "Week to 5 Dec 2026",
+  "checked": "2026-12-07",
   "url": "https://openrouter.ai/rankings",
   "licence": "CC BY 4.0",
   "basis": "Tokens processed through OpenRouter, a service developers use to call hundreds of AI models through one API. It shows what developers build with, not what consumers use.",
@@ -654,61 +662,61 @@
     1,
     "DeepSeek V4.1 Flash 1017",
     "DeepSeek",
-    100
+    97.4
    ],
    [
     2,
-    "Hy4 flash",
-    "Tencent",
-    26.6
+    "DeepSeek V4.1 Flash",
+    "DeepSeek",
+    13.4
    ],
    [
     3,
-    "DeepSeek V4.1 Flash",
-    "DeepSeek",
-    13.5
+    "GLM 5.3 Flash",
+    "Z.ai",
+    12.3
    ],
    [
     4,
-    "GLM 5.3 Flash",
-    "Z.ai",
-    12
+    "Hy4 flash",
+    "Tencent",
+    12.2
    ],
    [
     5,
-    "GPT-6 Luna",
-    "OpenAI",
-    7.39
+    "Claude Opus 5.5",
+    "Anthropic",
+    8.66
    ],
    [
     6,
-    "Claude Opus 5.5",
-    "Anthropic",
-    6.55
+    "GPT-6 Luna",
+    "OpenAI",
+    7.38
    ],
    [
     7,
-    "MiniMax M3.1 Flash",
-    "MiniMax",
-    4.76
+    "Kimi K3.1 Pro",
+    "Moonshot AI",
+    4.85
    ],
    [
     8,
-    "Kimi K3.1 Pro",
-    "Moonshot AI",
+    "MiniMax M3.1 Flash",
+    "MiniMax",
     4.71
    ],
    [
     9,
-    "GLM 5.3",
-    "Z.ai",
-    4.37
+    "Nemotron 3 Ultra (free)",
+    "NVIDIA",
+    4.62
    ],
    [
     10,
-    "Nemotron 3 Ultra (free)",
-    "NVIDIA",
-    4.33
+    "GLM 5.3",
+    "Z.ai",
+    4.02
    ]
   ],
   "note": "Cheap, fast models from DeepSeek, Tencent and Z.ai lead developer usage, while the Search Arena leaderboard above is led by flagship models from Alibaba, OpenAI and Anthropic. Popular with builders is not the same as preferred by searchers."

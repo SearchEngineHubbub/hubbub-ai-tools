@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "statuses": {
   "live": "Live",
   "beta": "Beta",
@@ -38,13 +38,14 @@
    "status": "live",
    "markets": "Inside the overview: US, Australia, Canada, India, Indonesia, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, Philippines, Singapore (English). Above or below: every AI Overviews market.",
    "formats": "Text and Shopping ads inside the overview; text, Shopping, local and app ads above or below it.",
-   "buying": "Automatic through existing Search, Shopping and Performance Max campaigns. No opt-out and no separate reporting.",
+   "buying": "Automatic through existing Search, Shopping and Performance Max campaigns. No opt-out and no separate reporting. Exact and phrase match keywords can now also serve when a query shows direct commercial intent (Dec 2026).",
    "pricing": "Normal campaign bidding.",
    "announced": "2024-10-03",
-   "updated": "2025-12-19",
+   "updated": "2026-12-04",
    "sources": [
     "https://support.google.com/google-ads/answer/16297775",
-    "https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/"
+    "https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/",
+    "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/"
    ],
    "official_source": true,
    "notes": "Not shown inside the overview for sensitive categories such as finance, health and politics."
@@ -56,16 +57,18 @@
    "status": "live",
    "markets": "US, plus Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, Philippines and Singapore from 28 Oct 2026. Brazil, Mexico and the UK planned for Q4 2026.",
    "formats": "Sponsored text ads and Shopping ads inside answers; ads on follow-up questions (US).",
-   "buying": "Automatic through Search, Shopping and Performance Max. AI Max and broad match can match on conversation context. No opt-out.",
+   "buying": "Automatic through Search, Shopping and Performance Max. AI Max and broad match can match on conversation context. No opt-out. Exact and phrase match keywords can now also serve when a query shows direct commercial intent (Dec 2026).",
    "pricing": "Normal campaign bidding.",
    "announced": "2025-05-21",
-   "updated": "2026-11-22",
+   "updated": "2026-12-04",
    "sources": [
     "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
-    "https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/"
+    "https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/",
+    "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
+    "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/"
    ],
    "official_source": true,
-   "notes": "Ads on follow-up questions (multiturn) launched in the US on 28 Oct 2026; testers report them appearing as deep as the fourth follow-up (Nov 2026). Google has not confirmed a full rollout."
+   "notes": "Ads on follow-up questions (multiturn) launched in the US on 28 Oct 2026; testers report them appearing as deep as the fourth follow-up (Nov 2026). Google has not confirmed a full rollout. Google is testing short product descriptions on Shopping ads at the bottom of AI Mode answers (reported Dec 2026)."
   },
   {
    "product": "AI Mode Direct Offers and new formats",
