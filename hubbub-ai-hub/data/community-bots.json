@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "source": {
   "name": "ai.robots.txt",
   "url": "https://github.com/ai-robots-txt/ai.robots.txt",
@@ -1278,6 +1278,14 @@
    "function": "AI Data Scrapers",
    "respects_robots": "Unclear at this time",
    "about": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/spider"
+  },
+  {
+   "name": "SunriseTranscriptionReach",
+   "operator": "Sunrise Transcription",
+   "type": "training",
+   "function": "AI data scraper for medical transcription",
+   "respects_robots": "Unclear at this time",
+   "about": "Scrapes data for AI training"
   },
   {
    "name": "TavilyBot",

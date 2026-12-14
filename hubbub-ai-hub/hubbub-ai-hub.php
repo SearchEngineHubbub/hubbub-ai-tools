@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Hubbub AI Hub
  * Description: AI Readiness Checker, AI Crawler Directory, AI Ads Opportunities, AI Citation Index and AI Search Insights for the Search Engine Hubbub Knowledge Hub, with a public JSON API for people and AI agents.
- * Version: 0.21.3
+ * Version: 0.21.4
  * Author: Search Engine Hubbub
  * License: GPL-2.0-or-later
  * Requires PHP: 7.4
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HUBBUB_AI_HUB_VERSION', '0.21.3' );
+define( 'HUBBUB_AI_HUB_VERSION', '0.21.4' );
 define( 'HUBBUB_AI_HUB_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HUBBUB_AI_HUB_URL', plugin_dir_url( __FILE__ ) );
 
@@ -1121,7 +1121,7 @@ final class Hubbub_AI_Hub {
 		$max  = $a['top'][0][3];
 		$rows = '';
 		foreach ( $a['top'] as $r ) {
-			$rows .= '<li><span class="hb-arena__rank">' . (int) $r[0] . '</span><span class="hb-arena__name"><b>' . esc_html( $r[1] ) . '</b><small>' . esc_html( $r[2] ) . ' · ' . esc_html( $r[4] ) . ' votes</small></span>'
+			$rows .= '<li><span class="hb-arena__rank">' . (int) $r[0] . '</span><span class="hb-arena__name"><b>' . esc_html( $r[1] ) . '</b><small>' . esc_html( $r[2] ) . ( empty( $r[4] ) ? '' : ' · ' . esc_html( $r[4] ) . ' votes' ) . '</small></span>'
 				. '<span class="hb-meter"><i style="--w:' . round( 40 + ( $r[3] - 1100 ) / max( 1, $max - 1100 ) * 60, 1 ) . '%"></i></span><b class="hb-arena__score">' . (int) $r[3] . '</b></li>';
 		}
 		$orgs = array();
