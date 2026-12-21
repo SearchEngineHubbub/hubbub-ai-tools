@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": {
   "name": "Trakkr Data",
   "url": "https://trakkr.ai/data",
@@ -515,6 +515,10 @@
     [
      "14 Dec 2026",
      90.6
+    ],
+    [
+     "21 Dec 2026",
+     90.6
     ]
    ]
   },
@@ -546,6 +550,10 @@
     [
      "14 Dec 2026",
      107
+    ],
+    [
+     "21 Dec 2026",
+     116
     ]
    ]
   }
@@ -553,7 +561,7 @@
  "summary": {
   "title": "What the data says right now",
   "range": "Jan 2025 to Dec 2026",
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "points": [
    {
     "theme": "traffic",
@@ -587,7 +595,7 @@
  },
  "search_arena": {
   "updated": "2026-11-20",
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "url": "https://arena.ai/leaderboard/search",
   "votes": "1,525,100",
   "models": 45,
@@ -646,7 +654,7 @@
     1
    ]
   ],
-  "note": "Amazon's web search agent is new at the top. Google's best entry, Gemini 3 Flash (Grounding), scores 1,195 and sits outside the top 15. Scores within a few points of each other overlap, so treat close ranks as ties.",
+  "note": "Amazon's web search agent leads. Google's best entry, Gemini 3 Pro (Grounding), ranks 17th. Scores within a few points of each other overlap, so treat close ranks as ties.",
   "who_cites_what": [
    [
     "Perplexity",
@@ -664,73 +672,73 @@
   "paper": "https://arxiv.org/abs/2506.05334"
  },
  "openrouter": {
-  "period": "Week to 12 Dec 2026",
-  "checked": "2026-12-14",
+  "period": "Week to 20 Dec 2026",
+  "checked": "2026-12-21",
   "url": "https://openrouter.ai/rankings",
   "licence": "CC BY 4.0",
   "basis": "Tokens processed through OpenRouter, a service developers use to call hundreds of AI models through one API. It shows what developers build with, not what consumers use.",
   "top": [
    [
     1,
-    "DeepSeek V4.1 Flash 1017",
+    "DeepSeek V4.1 Flash 1214",
     "DeepSeek",
-    79.3
+    110
    ],
    [
     2,
-    "GLM 5.3 Flash",
-    "Z.ai",
-    14.4
+    "DeepSeek V4.1 Flash 1017",
+    "DeepSeek",
+    50.7
    ],
    [
     3,
     "DeepSeek V4.1 Flash",
     "DeepSeek",
-    12.6
+    11.6
    ],
    [
     4,
-    "Claude Opus 5.5",
-    "Anthropic",
-    11.8
+    "Muse Ember 1.1 (free)",
+    "Meta",
+    9.55
    ],
    [
     5,
-    "Muse Ember 1.1 (free)",
-    "Meta",
-    11.0
+    "GLM 5.3 Flash",
+    "Z.ai",
+    9.17
    ],
    [
     6,
-    "Kimi K3.1 Pro",
-    "Moonshot AI",
-    8.43
+    "Claude Opus 5.5",
+    "Anthropic",
+    8.91
    ],
    [
     7,
     "GPT-6 Luna",
     "OpenAI",
-    8.13
+    8.42
    ],
    [
     8,
     "Hy4 flash",
     "Tencent",
-    7.32
+    6.34
    ],
    [
     9,
-    "MiniMax M3.1 Flash",
-    "MiniMax",
-    4.43
+    "Kimi K3.1 Pro",
+    "Moonshot AI",
+    4.82
    ],
    [
     10,
-    "Amazon Ergo",
-    "Amazon",
-    3.96
+    "Jev 1.13",
+    "Typesafe",
+    4.25
    ]
   ],
-  "note": "Cheap, fast models from DeepSeek and Z.ai lead developer usage, while the Search Arena leaderboard above is led by Amazon's search agent and flagship models from Alibaba, OpenAI and Anthropic. Popular with builders is not the same as preferred by searchers."
+  "note": "Cheap, fast models from DeepSeek lead developer usage by a wide margin, while the Search Arena leaderboard above is led by Amazon's search agent and flagship models from Alibaba, OpenAI and Anthropic. Popular with builders is not the same as preferred by searchers."
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-21",
  "source": {
   "name": "Trakkr Data",
   "url": "https://trakkr.ai/data",
@@ -7,365 +7,371 @@
   "licence_url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "source_page": "https://trakkr.ai/data/citations",
- "index_built": "2 Dec 2026",
+ "index_built": "16 Dec 2026",
  "since": "3 Oct 2025",
- "total_citations": "107M",
- "total_sites": "878K",
+ "total_citations": "116M",
+ "total_sites": "932K",
  "method": "Every link an AI answer cites for a brand Trakkr studies, trimmed to its site and counted. The public index does not split citations by AI engine.",
  "sites": [
   {
    "rank": 1,
    "site": "youtube.com",
    "kind": "Social",
-   "share": 2.58,
-   "pages_cited": 144406,
-   "brands_cited_for": 1553
+   "share": 2.53,
+   "pages_cited": 171613,
+   "brands_cited_for": 1739
   },
   {
    "rank": 2,
    "site": "google.com",
    "kind": "Other",
-   "share": 2.02,
-   "pages_cited": 114103,
-   "brands_cited_for": 1066
+   "share": 2.16,
+   "pages_cited": 190817,
+   "brands_cited_for": 1268
   },
   {
    "rank": 3,
    "site": "reddit.com",
    "kind": "Social",
-   "share": 1.31,
-   "pages_cited": 67159,
-   "brands_cited_for": 1733
+   "share": 1.26,
+   "pages_cited": 75951,
+   "brands_cited_for": 1899
   },
   {
    "rank": 4,
    "site": "en.wikipedia.org",
    "kind": "Reference",
-   "share": 1.09,
-   "pages_cited": 27437,
-   "brands_cited_for": 1937
+   "share": 1.03,
+   "pages_cited": 28366,
+   "brands_cited_for": 2081
   },
   {
    "rank": 5,
    "site": "linkedin.com",
    "kind": "Social",
-   "share": 0.67,
-   "pages_cited": 43678,
-   "brands_cited_for": 1540
+   "share": 0.66,
+   "pages_cited": 51941,
+   "brands_cited_for": 1703
   },
   {
    "rank": 6,
    "site": "facebook.com",
    "kind": "Social",
-   "share": 0.58,
-   "pages_cited": 37019,
-   "brands_cited_for": 1280
+   "share": 0.62,
+   "pages_cited": 55847,
+   "brands_cited_for": 1454
   },
   {
    "rank": 7,
    "site": "edmunds.com",
    "kind": "Other",
    "share": 0.43,
-   "pages_cited": 11029,
-   "brands_cited_for": 129
+   "pages_cited": 13186,
+   "brands_cited_for": 145
   },
   {
    "rank": 8,
    "site": "cars.com",
    "kind": "Other",
    "share": 0.38,
-   "pages_cited": 9278,
-   "brands_cited_for": 137
+   "pages_cited": 11763,
+   "brands_cited_for": 153
   },
   {
    "rank": 9,
    "site": "pmc.ncbi.nlm.nih.gov",
    "kind": "Academic",
-   "share": 0.33,
-   "pages_cited": 13870,
-   "brands_cited_for": 526
+   "share": 0.32,
+   "pages_cited": 15460,
+   "brands_cited_for": 580
   },
   {
    "rank": 10,
    "site": "instagram.com",
    "kind": "Social",
    "share": 0.3,
-   "pages_cited": 21530,
-   "brands_cited_for": 1114
+   "pages_cited": 27491,
+   "brands_cited_for": 1267
   },
   {
    "rank": 11,
    "site": "kbb.com",
    "kind": "Other",
    "share": 0.27,
-   "pages_cited": 5331,
-   "brands_cited_for": 138
+   "pages_cited": 6677,
+   "brands_cited_for": 154
   },
   {
    "rank": 12,
    "site": "g2.com",
    "kind": "Reviews",
    "share": 0.26,
-   "pages_cited": 11043,
-   "brands_cited_for": 829
+   "pages_cited": 12593,
+   "brands_cited_for": 920
   },
   {
    "rank": 13,
-   "site": "forbes.com",
-   "kind": "News",
-   "share": 0.24,
-   "pages_cited": 7211,
-   "brands_cited_for": 1145
-  },
-  {
-   "rank": 14,
    "site": "autotrader.com",
    "kind": "Other",
    "share": 0.24,
-   "pages_cited": 7272,
-   "brands_cited_for": 114
+   "pages_cited": 8747,
+   "brands_cited_for": 128
   },
   {
-   "rank": 15,
+   "rank": 14,
    "site": "gartner.com",
    "kind": "Other",
    "share": 0.23,
-   "pages_cited": 7685,
-   "brands_cited_for": 674
+   "pages_cited": 8210,
+   "brands_cited_for": 756
+  },
+  {
+   "rank": 15,
+   "site": "forbes.com",
+   "kind": "News",
+   "share": 0.23,
+   "pages_cited": 7517,
+   "brands_cited_for": 1202
   },
   {
    "rank": 16,
    "site": "cargurus.com",
    "kind": "Other",
    "share": 0.2,
-   "pages_cited": 6072,
-   "brands_cited_for": 121
+   "pages_cited": 7237,
+   "brands_cited_for": 136
   },
   {
    "rank": 17,
    "site": "carfax.com",
    "kind": "Other",
-   "share": 0.2,
-   "pages_cited": 4224,
-   "brands_cited_for": 119
+   "share": 0.19,
+   "pages_cited": 5124,
+   "brands_cited_for": 133
   },
   {
    "rank": 18,
    "site": "apps.apple.com",
    "kind": "App stores",
    "share": 0.19,
-   "pages_cited": 10236,
-   "brands_cited_for": 635
+   "pages_cited": 11905,
+   "brands_cited_for": 682
   },
   {
    "rank": 19,
-   "site": "dealerrater.com",
+   "site": "caranddriver.com",
    "kind": "Other",
    "share": 0.18,
-   "pages_cited": 3219,
-   "brands_cited_for": 108
+   "pages_cited": 6763,
+   "brands_cited_for": 169
   },
   {
    "rank": 20,
-   "site": "play.google.com",
-   "kind": "App stores",
+   "site": "dealerrater.com",
+   "kind": "Other",
    "share": 0.17,
-   "pages_cited": 9176,
-   "brands_cited_for": 593
+   "pages_cited": 3786,
+   "brands_cited_for": 122
   },
   {
    "rank": 21,
-   "site": "caranddriver.com",
-   "kind": "Other",
-   "share": 0.17,
-   "pages_cited": 3098,
-   "brands_cited_for": 153
+   "site": "play.google.com",
+   "kind": "App stores",
+   "share": 0.16,
+   "pages_cited": 10095,
+   "brands_cited_for": 642
   },
   {
    "rank": 22,
    "site": "techradar.com",
    "kind": "Tech",
-   "share": 0.17,
-   "pages_cited": 3011,
-   "brands_cited_for": 902
+   "share": 0.16,
+   "pages_cited": 3297,
+   "brands_cited_for": 989
   },
   {
    "rank": 23,
    "site": "clutch.co",
    "kind": "Other",
    "share": 0.15,
-   "pages_cited": 4465,
-   "brands_cited_for": 380
+   "pages_cited": 4879,
+   "brands_cited_for": 420
   },
   {
    "rank": 24,
    "site": "yelp.com",
    "kind": "Reviews",
-   "share": 0.15,
-   "pages_cited": 4734,
-   "brands_cited_for": 343
+   "share": 0.14,
+   "pages_cited": 5425,
+   "brands_cited_for": 385
   },
   {
    "rank": 25,
    "site": "f6s.com",
    "kind": "Other",
-   "share": 0.15,
-   "pages_cited": 6146,
-   "brands_cited_for": 830
+   "share": 0.14,
+   "pages_cited": 6687,
+   "brands_cited_for": 908
   },
   {
    "rank": 26,
    "site": "caredge.com",
    "kind": "Other",
    "share": 0.13,
-   "pages_cited": 1653,
-   "brands_cited_for": 111
+   "pages_cited": 2132,
+   "brands_cited_for": 125
   },
   {
    "rank": 27,
    "site": "truecar.com",
    "kind": "Other",
-   "share": 0.13,
-   "pages_cited": 3038,
-   "brands_cited_for": 111
+   "share": 0.12,
+   "pages_cited": 3510,
+   "brands_cited_for": 129
   },
   {
    "rank": 28,
-   "site": "worldmetrics.org",
-   "kind": "Other",
-   "share": 0.12,
-   "pages_cited": 5423,
-   "brands_cited_for": 594
-  },
-  {
-   "rank": 29,
    "site": "tripadvisor.com",
    "kind": "Reviews",
    "share": 0.12,
-   "pages_cited": 4299,
-   "brands_cited_for": 168
+   "pages_cited": 5481,
+   "brands_cited_for": 195
+  },
+  {
+   "rank": 29,
+   "site": "worldmetrics.org",
+   "kind": "Other",
+   "share": 0.11,
+   "pages_cited": 5432,
+   "brands_cited_for": 596
   },
   {
    "rank": 30,
    "site": "consumerreports.org",
    "kind": "Reviews",
    "share": 0.1,
-   "pages_cited": 2187,
-   "brands_cited_for": 290
+   "pages_cited": 2380,
+   "brands_cited_for": 306
   },
   {
    "rank": 31,
    "site": "toyota.com",
    "kind": "Other",
    "share": 0.1,
-   "pages_cited": 2369,
-   "brands_cited_for": 81
+   "pages_cited": 2970,
+   "brands_cited_for": 101
   },
   {
    "rank": 32,
    "site": "capitalone.com",
    "kind": "Other",
-   "share": 0.098,
-   "pages_cited": 3061,
-   "brands_cited_for": 156
+   "share": 0.1,
+   "pages_cited": 4284,
+   "brands_cited_for": 175
   },
   {
    "rank": 33,
-   "site": "dqsglobal.com",
+   "site": "gov.uk",
    "kind": "Other",
-   "share": 0.097,
-   "pages_cited": 1958,
-   "brands_cited_for": 17
+   "share": 0.099,
+   "pages_cited": 3428,
+   "brands_cited_for": 265
   },
   {
    "rank": 34,
-   "site": "gov.uk",
+   "site": "salesforce.com",
    "kind": "Other",
-   "share": 0.095,
-   "pages_cited": 2680,
-   "brands_cited_for": 219
+   "share": 0.098,
+   "pages_cited": 3813,
+   "brands_cited_for": 517
   },
   {
    "rank": 35,
-   "site": "salesforce.com",
+   "site": "dqsglobal.com",
    "kind": "Other",
-   "share": 0.095,
-   "pages_cited": 2990,
-   "brands_cited_for": 460
+   "share": 0.096,
+   "pages_cited": 2071,
+   "brands_cited_for": 17
   },
   {
    "rank": 36,
-   "site": "wifitalents.com",
+   "site": "guideflow.com",
    "kind": "Other",
    "share": 0.095,
-   "pages_cited": 5130,
-   "brands_cited_for": 605
+   "pages_cited": 1816,
+   "brands_cited_for": 610
   },
   {
    "rank": 37,
    "site": "nerdwallet.com",
    "kind": "Other",
-   "share": 0.094,
-   "pages_cited": 2691,
-   "brands_cited_for": 329
+   "share": 0.09,
+   "pages_cited": 2854,
+   "brands_cited_for": 354
   },
   {
    "rank": 38,
    "site": "medium.com",
    "kind": "Social",
-   "share": 0.092,
-   "pages_cited": 6857,
-   "brands_cited_for": 854
+   "share": 0.088,
+   "pages_cited": 7586,
+   "brands_cited_for": 932
   },
   {
    "rank": 39,
-   "site": "guideflow.com",
+   "site": "wifitalents.com",
    "kind": "Other",
-   "share": 0.09,
-   "pages_cited": 1399,
-   "brands_cited_for": 516
+   "share": 0.088,
+   "pages_cited": 5148,
+   "brands_cited_for": 617
   },
   {
    "rank": 40,
-   "site": "gitnux.org",
-   "kind": "Other",
+   "site": "learn.microsoft.com",
+   "kind": "Tech",
    "share": 0.087,
-   "pages_cited": 4925,
-   "brands_cited_for": 605
+   "pages_cited": 4959,
+   "brands_cited_for": 387
   },
   {
    "rank": 41,
-   "site": "amazon.com",
-   "kind": "E-commerce",
-   "share": 0.086,
-   "pages_cited": 5578,
-   "brands_cited_for": 324
+   "site": "quora.com",
+   "kind": "Social",
+   "share": 0.085,
+   "pages_cited": 6677,
+   "brands_cited_for": 949
   },
   {
-   "site": "learn.microsoft.com",
-   "share": 0.086,
-   "kind": "Tech"
+   "rank": 42,
+   "site": "landroverusa.com",
+   "kind": "Other",
+   "share": 0.084,
+   "pages_cited": 334,
+   "brands_cited_for": 40
   },
   {
    "rank": 43,
-   "site": "quora.com",
-   "kind": "Social",
-   "share": 0.086,
-   "pages_cited": 5428,
-   "brands_cited_for": 837
+   "site": "amazon.com",
+   "kind": "E-commerce",
+   "share": 0.082,
+   "pages_cited": 6604,
+   "brands_cited_for": 350
   },
   {
    "rank": 44,
-   "site": "landroverusa.com",
+   "site": "gitnux.org",
    "kind": "Other",
-   "share": 0.083,
-   "pages_cited": 291,
-   "brands_cited_for": 37
+   "share": 0.081,
+   "pages_cited": 4984,
+   "brands_cited_for": 619
   },
   {
+   "rank": 45,
    "site": "ibm.com",
    "kind": "Tech",
-   "share": 0.078
+   "share": 0.081,
+   "pages_cited": 3671,
+   "brands_cited_for": 444
   }
  ]
 }

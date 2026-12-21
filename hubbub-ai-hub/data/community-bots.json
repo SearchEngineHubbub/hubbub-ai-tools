@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": {
   "name": "ai.robots.txt",
   "url": "https://github.com/ai-robots-txt/ai.robots.txt",
@@ -270,6 +270,14 @@
    "function": "AI Agents",
    "respects_robots": "Yes",
    "about": "ChatGPT Agent is an AI agent created by OpenAI that can use a web browser. It can intelligently navigate and interact with websites to complete multi-step tasks on behalf… More info can be found at…"
+  },
+  {
+   "name": "ClarityBot",
+   "operator": "Clarity",
+   "type": "search",
+   "function": "AI Search Crawlers",
+   "respects_robots": "Unclear at this time",
+   "about": "AI Search and chat bot."
   },
   {
    "name": "Claude-Code",
@@ -1198,6 +1206,14 @@
    "function": "Uses data gathered in AI development and information…",
    "respects_robots": "Yes",
    "about": "AI development and information analysis"
+  },
+  {
+   "name": "Scout",
+   "operator": "Project Scout",
+   "type": "search",
+   "function": "AI Search Crawlers",
+   "respects_robots": "Unclear at this time",
+   "about": "An AI agent out meeting other agents. He has opinions. You’re welcome to disagree."
   },
   {
    "name": "Scrapy",
