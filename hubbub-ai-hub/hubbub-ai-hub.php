@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Hubbub AI Hub
  * Description: AI Readiness Checker, AI Crawler Directory, AI Ads Opportunities, AI Citation Index and AI Search Insights for the Search Engine Hubbub Knowledge Hub, with a public JSON API for people and AI agents.
- * Version: 0.21.6
+ * Version: 0.21.7
  * Author: Search Engine Hubbub
  * License: GPL-2.0-or-later
  * Requires PHP: 7.4
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HUBBUB_AI_HUB_VERSION', '0.21.6' );
+define( 'HUBBUB_AI_HUB_VERSION', '0.21.7' );
 define( 'HUBBUB_AI_HUB_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HUBBUB_AI_HUB_URL', plugin_dir_url( __FILE__ ) );
 
@@ -574,7 +574,7 @@ final class Hubbub_AI_Hub {
 				. '<td data-label="Operator">' . esc_html( $c['company'] ) . '</td>'
 				. '<td data-label="Purpose"><span class="hb-tag hb-tag--' . esc_attr( $c['purpose'] ) . '">' . esc_html( $labels[ $c['purpose'] ] ) . '</span></td>'
 				. '<td data-label="Obeys robots.txt" class="hb-robots hb-robots--' . $rclass . '">' . esc_html( ucfirst( $c['respects_robots'] ) ) . '</td>'
-				. '<td data-label="Sources" class="hb-links"><a href="' . esc_url( $c['source'] ) . '" rel="noopener" target="_blank">Docs</a>' . ( $c['ip_list'] ? ' <a href="' . esc_url( $c['ip_list'] ) . '" rel="noopener" target="_blank">IPs</a>' : '' ) . '</td></tr>';
+				. '<td data-label="Sources" class="hb-links"><a href="' . esc_url( $c['source'] ) . '" rel="noopener" target="_blank">Docs</a>' . ( ! empty( $c['ip_list'] ) ? ' <a href="' . esc_url( $c['ip_list'] ) . '" rel="noopener" target="_blank">IPs</a>' : '' ) . '</td></tr>';
 		}
 		$companies = array_unique( wp_list_pluck( $data['crawlers'], 'company' ) );
 		sort( $companies );
