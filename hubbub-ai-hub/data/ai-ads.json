@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "statuses": {
   "live": "Live",
   "beta": "Beta",
@@ -20,7 +20,7 @@
    "buying": "Self-serve Ads Manager (ads.openai.com), ad-tech partners such as Criteo, and a Shopify app. Product feeds can now be set up inside ChatGPT (CSV, hosted URL or SFTP), and one GA4 property can be imported in beta through an OpenAI account manager (Dec 2026). OpenAI also sells through three Chinese agencies (BlueMedia, Meetsocial and Tec-Do) for Chinese brands advertising outside China, and Salesforce Marketing Cloud can send conversion data to ChatGPT Ads (Dec 2026).",
    "pricing": "CPM at launch; CPC bidding added May 2026. Max Bid and Max CPC retire the week of 4 Jan 2027, replaced by Target CPA and Target CPC.",
    "announced": "2026-01-16",
-   "updated": "2026-12-21",
+   "updated": "2026-12-28",
    "sources": [
     "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
     "https://ppc.land/advertisers-in-26-more-countries-gain-chatgpt-ads-bringing-the-total-to-89/",
@@ -32,46 +32,50 @@
     "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
     "https://247wallst.com/investing/2026/12/15/openai-sells-chatgpt-ads-through-chinese-agencies-ahead-of-its-ipo-what-it-means-for-microsoft/",
     "https://ppc.land/openai-wants-to-write-the-campaign-and-sell-the-ad-slot-too",
-    "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/"
+    "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+    "https://seroundtable.com/recap-12-22-2026-42820.html"
    ],
    "official_source": true,
-   "notes": "Country count and rollout dates come from trade press. Not shown to under-18s or next to health, mental health or political topics. Third-party estimate (AdClarity, Nov 2026): about $70.7M of US ChatGPT ad spend in October 2026, up 127% on April. OpenAI says advertisers will not get prompt-level reports: ads match queries ChatGPT writes itself, and reporting is aggregate (impressions, clicks, spend, CTR, CPC, CPM, conversions) (Nov 2026). OpenAI's CFO said ads hit a $3bn annualised run rate on Cyber Monday, based on one day's sales, and that more than 100,000 advertisers have used the platform (Dec 2026). OpenAI launched ChatGPT for Marketing on 18 Dec 2026, a set of research, brief and creative tools whose sales page leads into ChatGPT Ads."
+   "notes": "Country count and rollout dates come from trade press. Not shown to under-18s or next to health, mental health or political topics. Third-party estimate (AdClarity, Nov 2026): about $70.7M of US ChatGPT ad spend in October 2026, up 127% on April. OpenAI says advertisers will not get prompt-level reports: ads match queries ChatGPT writes itself, and reporting is aggregate (impressions, clicks, spend, CTR, CPC, CPM, conversions) (Nov 2026). OpenAI's CFO said ads hit a $3bn annualised run rate on Cyber Monday, based on one day's sales, and that more than 100,000 advertisers have used the platform (Dec 2026). OpenAI launched ChatGPT for Marketing on 18 Dec 2026, a set of research, brief and creative tools whose sales page leads into ChatGPT Ads. OpenAI updated its ad policy in Dec 2026: no ads next to conversations focused on sensitive health, legal or financial topics."
   },
   {
    "product": "Ads in AI Overviews",
    "company": "Google",
    "surface": "Google Search",
    "status": "live",
-   "markets": "Inside the overview: US, Australia, Canada, India, Indonesia, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, Philippines, Singapore (English). Above or below: every AI Overviews market.",
+   "markets": "Inside the overview: US, Australia, Canada, India, Indonesia, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, Philippines, Singapore (English), plus Brazil and Mexico from Dec 2026. Above or below: every AI Overviews market.",
    "formats": "Text and Shopping ads inside the overview; text, Shopping, local and app ads above or below it.",
    "buying": "Automatic through existing Search, Shopping and Performance Max campaigns. No opt-out and no separate reporting. Exact and phrase match keywords can now also serve when a query shows direct commercial intent (Dec 2026).",
    "pricing": "Normal campaign bidding.",
    "announced": "2024-10-03",
-   "updated": "2026-12-04",
+   "updated": "2026-12-28",
    "sources": [
     "https://support.google.com/google-ads/answer/16297775",
     "https://blog.google/products/ads-commerce/google-lens-ai-overviews-ads-marketers/",
-    "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/"
+    "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
+    "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+    "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
    ],
    "official_source": true,
-   "notes": "Not shown inside the overview for sensitive categories such as finance, health and politics."
+   "notes": "Not shown inside the overview for sensitive categories such as finance, health and politics. Google is testing a longer AI-written description above ads in AI Overviews: an intro line plus bullet points for each advertiser (spotted Dec 2026, not confirmed by Google)."
   },
   {
    "product": "Ads in AI Mode",
    "company": "Google",
    "surface": "Google Search",
    "status": "live",
-   "markets": "US, plus Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, Philippines and Singapore from 28 Oct 2026. Brazil, Mexico and the UK planned for Q4 2026.",
+   "markets": "US, plus Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, Philippines and Singapore from 28 Oct 2026, and Brazil and Mexico from Dec 2026. The UK is still planned.",
    "formats": "Sponsored text ads and Shopping ads inside answers; ads on follow-up questions (US).",
    "buying": "Automatic through Search, Shopping and Performance Max. AI Max and broad match can match on conversation context. No opt-out. Exact and phrase match keywords can now also serve when a query shows direct commercial intent (Dec 2026).",
    "pricing": "Normal campaign bidding.",
    "announced": "2025-05-21",
-   "updated": "2026-12-04",
+   "updated": "2026-12-28",
    "sources": [
     "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
     "https://ppc.land/google-ai-mode-ads-appear-as-deep-as-the-fourth-follow-up-question/",
     "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
-    "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/"
+    "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
+    "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
    ],
    "official_source": true,
    "notes": "Ads on follow-up questions (multiturn) launched in the US on 28 Oct 2026; testers report them appearing as deep as the fourth follow-up (Nov 2026). Google has not confirmed a full rollout. Google is testing short product descriptions on Shopping ads at the bottom of AI Mode answers (reported Dec 2026)."
@@ -86,12 +90,13 @@
    "buying": "Direct Offers set in Performance Max and Shopping with Merchant Center feeds; Google recommends AI Max and Performance Max for the rest.",
    "pricing": "Not stated.",
    "announced": "2026-01-12",
-   "updated": "2026-05-20",
+   "updated": "2026-12-28",
    "sources": [
-    "https://blog.google/products/ads-commerce/a-new-generation-of-ads-for-the-ai-era-of-search/"
+    "https://blog.google/products/ads-commerce/a-new-generation-of-ads-for-the-ai-era-of-search/",
+    "https://seroundtable.com/recap-12-22-2026-42820.html"
    ],
    "official_source": true,
-   "notes": ""
+   "notes": "The Wall Street Journal reported in Dec 2026 that Google is testing further AI ad formats in AI Overviews and AI Mode, including ads placed inside the answer, under the name \"Intentional Discovery\". Google has not announced it."
   },
   {
    "product": "Ads in Microsoft Copilot",
